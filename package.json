@@ -1,0 +1,13 @@
+{
+  "name": "servidor-html-estatico",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "express": "^4.19.2",
+    "hbs": "^4.2.0"
+  }
+}

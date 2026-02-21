@@ -1,0 +1,22 @@
+[
+  {
+    "usuario": "lala",
+    "mensaje": "uno"
+  },
+  {
+    "usuario": "usuario",
+    "mensaje": "ejemplo"
+  },
+  {
+    "usuario": "cesar",
+    "mensaje": "lala"
+  },
+  {
+    "usuario": "cata",
+    "mensaje": "hola, me gusta los gatos"
+  },
+  {
+    "usuario": "lucy",
+    "mensaje": "quiero comida"
+  }
+]
